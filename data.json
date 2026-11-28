@@ -1084,5 +1084,33 @@
     "details": "Что известно об атаке дронов на склады Wildberries в Краснодаре и Невинномысске - Ведомости",
     "news_title": "Что известно об атаке дронов на склады Wildberries в Краснодаре и Невинномысске - Ведомости",
     "source_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTENnRDZQcXVBYkhoU3dLWTJHWE9CQ2dNanpFSnJDTjRsY3pzVkoyeTdNMEVTNm9qUU1odG1BTzg1X1p4Y0d6bDJtYnlsRmZ3bjhyU3FtTE04YURFaVZ1bWI1dm9Fa1RPLVcwMDlQeHM1bG1zZG9OMW1kd28wb0dQQ1J3?oc=5"
+  },
+  {
+    "id": "auto-1795865632-0",
+    "platform": "Ozon",
+    "name": "Ozon 罗斯托夫仓",
+    "type": "ozon-damaged",
+    "lat": 47.2333,
+    "lng": 39.7,
+    "area": "未知",
+    "date": "Sat, 29 Aug 2026",
+    "status": "监测到异常(火灾/袭击)",
+    "details": "В Ростовской области РФ дроны атаковали склады OZON и DNS - Українська правда",
+    "news_title": "В Ростовской области РФ дроны атаковали склады OZON и DNS - Українська правда",
+    "source_url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1wdWxCbTBySlBZSkhqUWxmc2dvM2NqbnF0cTZZaEFES3NaWmVSV3VDbWJTcFBVNmZWOGRDUHNCR3hoX3lmWTRiSVRCcU5CbnlCMkp3bTVNa0k4UUdZa1RkWVFKOTbSAXBBVV95cUxNd0JmYlVydFB4aVk3ZFZZUVJvSDZFWWVtZnhkYTZscjBVMXJ3eU9VSzVwQjB6eWY5TXFGSFVJTncwUmFURWhqdVR0ekxRZi1fX2RsT2FyeU0tYXFwTjBsNnJKZWM1QWdFSW0wLV9VZ1FJ?oc=5"
+  },
+  {
+    "id": "auto-1795865632-1",
+    "platform": "Wildberries",
+    "name": "Ozon 克拉斯诺达尔仓",
+    "type": "wb-damaged",
+    "lat": 45.0355,
+    "lng": 38.9753,
+    "area": "150,000 m²",
+    "date": "Wed, 22 Jul 2026",
+    "status": "监测到异常(火灾/袭击)",
+    "details": "В Краснодаре локализован пожар на складе Wildberries - Эксперт ЮГ",
+    "news_title": "В Краснодаре локализован пожар на складе Wildberries - Эксперт ЮГ",
+    "source_url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWnBvcnIwQWZHWDExT0lGM2pDZjdIdEc4UlVsTkdudTlKZXR3dTVsZU00akcyNkhkdklFSjQwQWh2QURDZml1NlhkU3JXSXdYemhlaGs4SENGVmNrZHhra2FlU2t4N3VYZnRQcTBkTl9zalZvb0ZFWms0ZW1BXzBWQi1icThjNnFRd0NUdjlVNA?oc=5"
   }
 ]
